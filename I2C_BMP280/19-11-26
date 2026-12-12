@@ -1,0 +1,1624 @@
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x50 0x90 0x81 0x64 0x80  adc_P=447753 adc_T=529992                                                                                                                                                                              
+T = 26.56 C   P = 948.96 hPa                                                                                                                                                                                                                
+[STAT] ok=4 errors=0                                                                                                                                                                                                                        
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x50 0xC0 0x81 0x65 0x00  adc_P=447756 adc_T=530000                                                                                                                                                                              
+T = 26.56 C   P = 948.99 hPa                                                                                                                                                                                                                
+[STAT] ok=5 errors=0                                                                                                                                                                                                                        
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x51 0x00 0x81 0x66 0x00  adc_P=447760 adc_T=530016                                                                                                                                                                              
+T = 26.56 C   P = 948.97 hPa                                                                                                                                                                                                                
+[STAT] ok=6 errors=0                                                                                                                                                                                                                        
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x51 0x60 0x81 0x66 0x80  adc_P=447766 adc_T=530024                                                                                                                                                                              
+T = 26.57 C   P = 948.96 hPa                                                                                                                                                                                                                
+[STAT] ok=7 errors=0                                                                                                                                                                                                                        
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x51 0x90 0x81 0x67 0x00  adc_P=447769 adc_T=530032                                                                                                                                                                              
+T = 26.57 C   P = 948.96 hPa                                                                                                                                                                                                                
+[STAT] ok=8 errors=0                                                                                                                                                                                                                        
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x51 0x60 0x81 0x67 0x80  adc_P=447766 adc_T=530040                                                                                                                                                                              
+T = 26.57 C   P = 948.96 hPa                                                                                                                                                                                                                
+[STAT] ok=9 errors=0                                                                                                                                                                                                                        
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x51 0x70 0x81 0x68 0x00  adc_P=447767 adc_T=530048                                                                                                                                                                              
+T = 26.57 C   P = 948.96 hPa                                                                                                                                                                                                                
+[STAT] ok=10 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x51 0x70 0x81 0x68 0x00  adc_P=447767 adc_T=530048                                                                                                                                                                              
+T = 26.57 C   P = 948.96 hPa                                                                                                                                                                                                                
+[STAT] ok=11 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x51 0xA0 0x81 0x69 0x00  adc_P=447770 adc_T=530064                                                                                                                                                                              
+T = 26.58 C   P = 948.99 hPa                                                                                                                                                                                                                
+[STAT] ok=12 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x51 0xA0 0x81 0x69 0x80  adc_P=447770 adc_T=530072                                                                                                                                                                              
+T = 26.58 C   P = 948.99 hPa                                                                                                                                                                                                                
+[STAT] ok=13 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x51 0xC0 0x81 0x6A 0x00  adc_P=447772 adc_T=530080                                                                                                                                                                              
+T = 26.58 C   P = 948.97 hPa                                                                                                                                                                                                                
+[STAT] ok=14 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x51 0xF0 0x81 0x6A 0x80  adc_P=447775 adc_T=530088                                                                                                                                                                              
+T = 26.59 C   P = 948.97 hPa                                                                                                                                                                                                                
+[STAT] ok=15 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x52 0x90 0x81 0x6B 0x00  adc_P=447785 adc_T=530096                                                                                                                                                                              
+T = 26.59 C   P = 948.95 hPa                                                                                                                                                                                                                
+[STAT] ok=16 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x52 0xE0 0x81 0x6B 0x80  adc_P=447790 adc_T=530104                                                                                                                                                                              
+T = 26.59 C   P = 948.94 hPa                                                                                                                                                                                                                
+[STAT] ok=17 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x52 0xF0 0x81 0x6C 0x80  adc_P=447791 adc_T=530120                                                                                                                                                                              
+T = 26.60 C   P = 948.97 hPa                                                                                                                                                                                                                
+[STAT] ok=18 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x53 0x00 0x81 0x6D 0x00  adc_P=447792 adc_T=530128                                                                                                                                                                              
+T = 26.60 C   P = 948.96 hPa                                                                                                                                                                                                                
+[STAT] ok=19 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x53 0x20 0x81 0x6D 0x80  adc_P=447794 adc_T=530136                                                                                                                                                                              
+T = 26.60 C   P = 948.96 hPa                                                                                                                                                                                                                
+[STAT] ok=20 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x53 0x30 0x81 0x6E 0x00  adc_P=447795 adc_T=530144                                                                                                                                                                              
+T = 26.60 C   P = 948.96 hPa                                                                                                                                                                                                                
+[STAT] ok=21 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x53 0x60 0x81 0x6E 0x80  adc_P=447798 adc_T=530152                                                                                                                                                                              
+T = 26.61 C   P = 948.95 hPa                                                                                                                                                                                                                
+[STAT] ok=22 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x53 0x80 0x81 0x6F 0x80  adc_P=447800 adc_T=530168                                                                                                                                                                              
+T = 26.61 C   P = 948.95 hPa                                                                                                                                                                                                                
+[STAT] ok=23 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x53 0x80 0x81 0x70 0x00  adc_P=447800 adc_T=530176                                                                                                                                                                              
+T = 26.61 C   P = 948.95 hPa                                                                                                                                                                                                                
+[STAT] ok=24 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x54 0x00 0x81 0x71 0x80  adc_P=447808 adc_T=530200                                                                                                                                                                              
+T = 26.62 C   P = 949.00 hPa                                                                                                                                                                                                                
+[STAT] ok=25 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x54 0x20 0x81 0x72 0x00  adc_P=447810 adc_T=530208                                                                                                                                                                              
+T = 26.62 C   P = 948.99 hPa                                                                                                                                                                                                                
+[STAT] ok=26 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x54 0x60 0x81 0x73 0x80  adc_P=447814 adc_T=530232                                                                                                                                                                              
+T = 26.63 C   P = 948.99 hPa                                                                                                                                                                                                                
+[STAT] ok=27 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x54 0x90 0x81 0x74 0x00  adc_P=447817 adc_T=530240                                                                                                                                                                              
+T = 26.63 C   P = 948.97 hPa                                                                                                                                                                                                                
+[STAT] ok=28 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x54 0xB0 0x81 0x75 0x80  adc_P=447819 adc_T=530264                                                                                                                                                                              
+T = 26.64 C   P = 949.00 hPa                                                                                                                                                                                                                
+[STAT] ok=29 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x54 0xE0 0x81 0x75 0x80  adc_P=447822 adc_T=530264                                                                                                                                                                              
+T = 26.64 C   P = 949.00 hPa                                                                                                                                                                                                                
+[STAT] ok=30 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x55 0x20 0x81 0x76 0x00  adc_P=447826 adc_T=530272                                                                                                                                                                              
+T = 26.64 C   P = 948.99 hPa                                                                                                                                                                                                                
+[STAT] ok=31 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x55 0x20 0x81 0x76 0x00  adc_P=447826 adc_T=530272                                                                                                                                                                              
+T = 26.64 C   P = 948.99 hPa                                                                                                                                                                                                                
+[STAT] ok=32 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x55 0x10 0x81 0x76 0x80  adc_P=447825 adc_T=530280                                                                                                                                                                              
+T = 26.65 C   P = 948.99 hPa                                                                                                                                                                                                                
+[STAT] ok=33 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x55 0x10 0x81 0x76 0x00  adc_P=447825 adc_T=530272                                                                                                                                                                              
+T = 26.64 C   P = 948.99 hPa                                                                                                                                                                                                                
+[STAT] ok=34 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x54 0xE0 0x81 0x76 0x00  adc_P=447822 adc_T=530272                                                                                                                                                                              
+T = 26.64 C   P = 949.00 hPa                                                                                                                                                                                                                
+[STAT] ok=35 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x54 0xD0 0x81 0x76 0x80  adc_P=447821 adc_T=530280                                                                                                                                                                              
+T = 26.65 C   P = 949.00 hPa                                                                                                                                                                                                                
+[STAT] ok=36 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x55 0x00 0x81 0x77 0x00  adc_P=447824 adc_T=530288                                                                                                                                                                              
+T = 26.65 C   P = 948.99 hPa                                                                                                                                                                                                                
+[STAT] ok=37 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x54 0xF0 0x81 0x77 0x00  adc_P=447823 adc_T=530288                                                                                                                                                                              
+T = 26.65 C   P = 948.99 hPa                                                                                                                                                                                                                
+[STAT] ok=38 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x55 0x20 0x81 0x77 0x00  adc_P=447826 adc_T=530288                                                                                                                                                                              
+T = 26.65 C   P = 948.99 hPa                                                                                                                                                                                                                
+[STAT] ok=39 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x55 0x20 0x81 0x76 0x80  adc_P=447826 adc_T=530280                                                                                                                                                                              
+T = 26.65 C   P = 948.99 hPa                                                                                                                                                                                                                
+[STAT] ok=40 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x55 0x50 0x81 0x77 0x00  adc_P=447829 adc_T=530288                                                                                                                                                                              
+T = 26.65 C   P = 948.97 hPa                                                                                                                                                                                                                
+[STAT] ok=41 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x55 0x90 0x81 0x76 0x80  adc_P=447833 adc_T=530280                                                                                                                                                                              
+T = 26.65 C   P = 948.97 hPa                                                                                                                                                                                                                
+[STAT] ok=42 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x55 0xB0 0x81 0x76 0x00  adc_P=447835 adc_T=530272                                                                                                                                                                              
+T = 26.64 C   P = 948.96 hPa                                                                                                                                                                                                                
+[STAT] ok=43 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x55 0xA0 0x81 0x76 0x80  adc_P=447834 adc_T=530280                                                                                                                                                                              
+T = 26.65 C   P = 948.97 hPa                                                                                                                                                                                                                
+[STAT] ok=44 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x55 0xB0 0x81 0x77 0x00  adc_P=447835 adc_T=530288                                                                                                                                                                              
+T = 26.65 C   P = 948.96 hPa                                                                                                                                                                                                                
+[STAT] ok=45 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x55 0xD0 0x81 0x78 0x80  adc_P=447837 adc_T=530312                                                                                                                                                                              
+T = 26.66 C   P = 949.00 hPa                                                                                                                                                                                                                
+[STAT] ok=46 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x56 0x00 0x81 0x79 0x00  adc_P=447840 adc_T=530320                                                                                                                                                                              
+T = 26.66 C   P = 948.99 hPa                                                                                                                                                                                                                
+[STAT] ok=47 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x56 0x40 0x81 0x7A 0x00  adc_P=447844 adc_T=530336                                                                                                                                                                              
+T = 26.66 C   P = 948.97 hPa                                                                                                                                                                                                                
+[STAT] ok=48 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x56 0x40 0x81 0x7A 0x00  adc_P=447844 adc_T=530336                                                                                                                                                                              
+T = 26.66 C   P = 948.97 hPa                                                                                                                                                                                                                
+[STAT] ok=49 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x56 0xB0 0x81 0x7B 0x00  adc_P=447851 adc_T=530352                                                                                                                                                                              
+T = 26.67 C   P = 948.96 hPa                                                                                                                                                                                                                
+[STAT] ok=50 errors=0                                                                                                                                                                                                                       
+*** Booting nRF Connect SDK Bare Metal v2.0.1-51484143c091 ***                                                                                                                                                                              
+                                                                                                                                                                                                                                            
+BMP280 (TWIM21, SCL=P1.11, SDA=P1.10)                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xD0 len=1 -> OK                                                                                                                                                                                                  
+[BMP] probing 0x76 then 0x77 (read chip ID reg 0xD0)                                                                                                                                                                                        
+Found device at 0x76, chip ID 0x58 (BMP280)                                                                                                                                                                                                 
+[I2C] WRITE addr=0x76 reg=0xE0 len=1 -> OK                                                                                                                                                                                                  
+[I2C] READ  addr=0x76 reg=0x88 len=24 -> OK                                                                                                                                                                                                 
+[BMP] calibration bytes: 0xF9 0x6C 0x5A 0x68 0x18 0xFC 0xA7 0x8D 0x50 0xD6 0xD0                                                                                                                                                             
+0x0B 0x6E 0x0C 0xBE 0x00 0xF9 0xFF 0x8C 0x3C 0xF8 0xC6 0x70 0x17                                                                                                                                                                            
+[I2C] WRITE addr=0x76 reg=0xF5 len=1 -> OK                                                                                                                                                                                                  
+[I2C] WRITE addr=0x76 reg=0xF4 len=1 -> OK                                                                                                                                                                                                  
+[I2C] READ  addr=0x76 reg=0xF4 len=1 -> OK                                                                                                                                                                                                  
+[BMP] ctrl_meas readback=0x57 (matches, sensor is measuring)                                                                                                                                                                                
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x56 0x80 0x81 0x7F 0x00  adc_P=447848 adc_T=530416                                                                                                                                                                              
+T = 26.69 C   P = 949.00 hPa                                                                                                                                                                                                                
+[STAT] ok=1 errors=0                                                                                                                                                                                                                        
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x56 0x40 0x81 0x7E 0x80  adc_P=447844 adc_T=530408                                                                                                                                                                              
+T = 26.69 C   P = 949.01 hPa                                                                                                                                                                                                                
+[STAT] ok=2 errors=0                                                                                                                                                                                                                        
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x56 0xC0 0x81 0x7E 0x80  adc_P=447852 adc_T=530408                                                                                                                                                                              
+T = 26.69 C   P = 948.99 hPa                                                                                                                                                                                                                
+[STAT] ok=3 errors=0                                                                                                                                                                                                                        
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x56 0xE0 0x81 0x7E 0x80  adc_P=447854 adc_T=530408                                                                                                                                                                              
+T = 26.69 C   P = 948.99 hPa                                                                                                                                                                                                                
+[STAT] ok=4 errors=0                                                                                                                                                                                                                        
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x57 0x20 0x81 0x7E 0x80  adc_P=447858 adc_T=530408                                                                                                                                                                              
+T = 26.69 C   P = 948.97 hPa                                                                                                                                                                                                                
+[STAT] ok=5 errors=0                                                                                                                                                                                                                        
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x57 0x60 0x81 0x7F 0x00  adc_P=447862 adc_T=530416                                                                                                                                                                              
+T = 26.69 C   P = 948.96 hPa                                                                                                                                                                                                                
+[STAT] ok=6 errors=0                                                                                                                                                                                                                        
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x57 0x70 0x81 0x7F 0x00  adc_P=447863 adc_T=530416                                                                                                                                                                              
+T = 26.69 C   P = 948.96 hPa                                                                                                                                                                                                                
+[STAT] ok=7 errors=0                                                                                                                                                                                                                        
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x57 0xD0 0x81 0x7F 0x80  adc_P=447869 adc_T=530424                                                                                                                                                                              
+T = 26.69 C   P = 948.95 hPa                                                                                                                                                                                                                
+[STAT] ok=8 errors=0                                                                                                                                                                                                                        
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x57 0xC0 0x81 0x80 0x00  adc_P=447868 adc_T=530432                                                                                                                                                                              
+T = 26.70 C   P = 948.99 hPa                                                                                                                                                                                                                
+[STAT] ok=9 errors=0                                                                                                                                                                                                                        
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x58 0x10 0x81 0x80 0x80  adc_P=447873 adc_T=530440                                                                                                                                                                              
+T = 26.70 C   P = 948.97 hPa                                                                                                                                                                                                                
+[STAT] ok=10 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x57 0xF0 0x81 0x81 0x00  adc_P=447871 adc_T=530448                                                                                                                                                                              
+T = 26.70 C   P = 948.99 hPa                                                                                                                                                                                                                
+[STAT] ok=11 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x57 0xB0 0x81 0x82 0x80  adc_P=447867 adc_T=530472                                                                                                                                                                              
+T = 26.71 C   P = 948.99 hPa                                                                                                                                                                                                                
+[STAT] ok=12 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x57 0xD0 0x81 0x82 0x80  adc_P=447869 adc_T=530472                                                                                                                                                                              
+T = 26.71 C   P = 948.99 hPa                                                                                                                                                                                                                
+[STAT] ok=13 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x58 0x20 0x81 0x83 0x00  adc_P=447874 adc_T=530480                                                                                                                                                                              
+T = 26.71 C   P = 948.97 hPa                                                                                                                                                                                                                
+[STAT] ok=14 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x58 0x50 0x81 0x84 0x00  adc_P=447877 adc_T=530496                                                                                                                                                                              
+T = 26.72 C   P = 949.00 hPa                                                                                                                                                                                                                
+[STAT] ok=15 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x58 0x70 0x81 0x84 0x00  adc_P=447879 adc_T=530496                                                                                                                                                                              
+T = 26.72 C   P = 949.00 hPa                                                                                                                                                                                                                
+[STAT] ok=16 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x58 0xA0 0x81 0x84 0x80  adc_P=447882 adc_T=530504                                                                                                                                                                              
+T = 26.72 C   P = 948.99 hPa                                                                                                                                                                                                                
+[STAT] ok=17 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x58 0x70 0x81 0x85 0x00  adc_P=447879 adc_T=530512                                                                                                                                                                              
+T = 26.72 C   P = 949.00 hPa                                                                                                                                                                                                                
+[STAT] ok=18 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x58 0x60 0x81 0x85 0x80  adc_P=447878 adc_T=530520                                                                                                                                                                              
+T = 26.72 C   P = 949.00 hPa                                                                                                                                                                                                                
+[STAT] ok=19 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x58 0xD0 0x81 0x86 0x80  adc_P=447885 adc_T=530536                                                                                                                                                                              
+T = 26.73 C   P = 948.97 hPa                                                                                                                                                                                                                
+[STAT] ok=20 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x59 0x10 0x81 0x87 0x00  adc_P=447889 adc_T=530544                                                                                                                                                                              
+T = 26.73 C   P = 948.97 hPa                                                                                                                                                                                                                
+[STAT] ok=21 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x59 0x60 0x81 0x87 0x80  adc_P=447894 adc_T=530552                                                                                                                                                                              
+T = 26.73 C   P = 948.99 hPa                                                                                                                                                                                                                
+[STAT] ok=22 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x59 0x70 0x81 0x88 0x00  adc_P=447895 adc_T=530560                                                                                                                                                                              
+T = 26.74 C   P = 948.99 hPa                                                                                                                                                                                                                
+[STAT] ok=23 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x59 0x50 0x81 0x88 0x80  adc_P=447893 adc_T=530568                                                                                                                                                                              
+T = 26.74 C   P = 949.00 hPa                                                                                                                                                                                                                
+[STAT] ok=24 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x59 0x90 0x81 0x88 0x80  adc_P=447897 adc_T=530568                                                                                                                                                                              
+T = 26.74 C   P = 948.99 hPa                                                                                                                                                                                                                
+[STAT] ok=25 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x59 0x90 0x81 0x88 0x80  adc_P=447897 adc_T=530568                                                                                                                                                                              
+T = 26.74 C   P = 948.99 hPa                                                                                                                                                                                                                
+[STAT] ok=26 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x59 0xC0 0x81 0x89 0x80  adc_P=447900 adc_T=530584                                                                                                                                                                              
+T = 26.74 C   P = 948.97 hPa                                                                                                                                                                                                                
+[STAT] ok=27 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x59 0xB0 0x81 0x89 0x80  adc_P=447899 adc_T=530584                                                                                                                                                                              
+T = 26.74 C   P = 948.97 hPa                                                                                                                                                                                                                
+[STAT] ok=28 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x59 0xF0 0x81 0x89 0x80  adc_P=447903 adc_T=530584                                                                                                                                                                              
+T = 26.74 C   P = 948.97 hPa                                                                                                                                                                                                                
+[STAT] ok=29 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x59 0xF0 0x81 0x8A 0x00  adc_P=447903 adc_T=530592                                                                                                                                                                              
+T = 26.75 C   P = 948.97 hPa                                                                                                                                                                                                                
+[STAT] ok=30 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5A 0x10 0x81 0x8B 0x00  adc_P=447905 adc_T=530608                                                                                                                                                                              
+T = 26.75 C   P = 949.00 hPa                                                                                                                                                                                                                
+[STAT] ok=31 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5A 0x30 0x81 0x8B 0x00  adc_P=447907 adc_T=530608                                                                                                                                                                              
+T = 26.75 C   P = 949.00 hPa                                                                                                                                                                                                                
+[STAT] ok=32 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5A 0x50 0x81 0x8B 0x80  adc_P=447909 adc_T=530616                                                                                                                                                                              
+T = 26.75 C   P = 948.99 hPa                                                                                                                                                                                                                
+[STAT] ok=33 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5A 0x10 0x81 0x8B 0x80  adc_P=447905 adc_T=530616                                                                                                                                                                              
+T = 26.75 C   P = 949.00 hPa                                                                                                                                                                                                                
+[STAT] ok=34 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5A 0x20 0x81 0x8C 0x00  adc_P=447906 adc_T=530624                                                                                                                                                                              
+T = 26.76 C   P = 949.00 hPa                                                                                                                                                                                                                
+[STAT] ok=35 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5A 0x60 0x81 0x8C 0x80  adc_P=447910 adc_T=530632                                                                                                                                                                              
+T = 26.76 C   P = 948.99 hPa                                                                                                                                                                                                                
+[STAT] ok=36 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5A 0x80 0x81 0x8D 0x00  adc_P=447912 adc_T=530640                                                                                                                                                                              
+T = 26.76 C   P = 948.99 hPa                                                                                                                                                                                                                
+[STAT] ok=37 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5A 0x70 0x81 0x8D 0x00  adc_P=447911 adc_T=530640                                                                                                                                                                              
+T = 26.76 C   P = 948.99 hPa                                                                                                                                                                                                                
+[STAT] ok=38 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5A 0xA0 0x81 0x8D 0x80  adc_P=447914 adc_T=530648                                                                                                                                                                              
+T = 26.76 C   P = 948.97 hPa                                                                                                                                                                                                                
+[STAT] ok=39 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5A 0x90 0x81 0x8D 0x80  adc_P=447913 adc_T=530648                                                                                                                                                                              
+T = 26.76 C   P = 948.97 hPa                                                                                                                                                                                                                
+[STAT] ok=40 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5A 0x90 0x81 0x8E 0x00  adc_P=447913 adc_T=530656                                                                                                                                                                              
+T = 26.77 C   P = 948.97 hPa                                                                                                                                                                                                                
+[STAT] ok=41 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5A 0xE0 0x81 0x8E 0x00  adc_P=447918 adc_T=530656                                                                                                                                                                              
+T = 26.77 C   P = 948.97 hPa                                                                                                                                                                                                                
+[STAT] ok=42 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5B 0x00 0x81 0x8E 0x80  adc_P=447920 adc_T=530664                                                                                                                                                                              
+T = 26.77 C   P = 948.96 hPa                                                                                                                                                                                                                
+[STAT] ok=43 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5B 0x50 0x81 0x8F 0x80  adc_P=447925 adc_T=530680                                                                                                                                                                              
+T = 26.77 C   P = 948.99 hPa                                                                                                                                                                                                                
+[STAT] ok=44 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5B 0x70 0x81 0x8F 0x80  adc_P=447927 adc_T=530680                                                                                                                                                                              
+T = 26.77 C   P = 948.99 hPa                                                                                                                                                                                                                
+[STAT] ok=45 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5B 0x80 0x81 0x8F 0x80  adc_P=447928 adc_T=530680                                                                                                                                                                              
+T = 26.77 C   P = 948.97 hPa                                                                                                                                                                                                                
+[STAT] ok=46 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5B 0x80 0x81 0x90 0x00  adc_P=447928 adc_T=530688                                                                                                                                                                              
+T = 26.78 C   P = 948.97 hPa                                                                                                                                                                                                                
+[STAT] ok=47 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5B 0xA0 0x81 0x90 0x80  adc_P=447930 adc_T=530696                                                                                                                                                                              
+T = 26.78 C   P = 948.97 hPa                                                                                                                                                                                                                
+[STAT] ok=48 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5B 0xA0 0x81 0x90 0x80  adc_P=447930 adc_T=530696                                                                                                                                                                              
+T = 26.78 C   P = 948.97 hPa                                                                                                                                                                                                                
+[STAT] ok=49 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5C 0x20 0x81 0x91 0x80  adc_P=447938 adc_T=530712                                                                                                                                                                              
+T = 26.78 C   P = 948.96 hPa                                                                                                                                                                                                                
+[STAT] ok=50 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5C 0x50 0x81 0x91 0x80  adc_P=447941 adc_T=530712                                                                                                                                                                              
+T = 26.78 C   P = 948.95 hPa                                                                                                                                                                                                                
+[STAT] ok=51 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5C 0x60 0x81 0x92 0x00  adc_P=447942 adc_T=530720                                                                                                                                                                              
+T = 26.79 C   P = 948.95 hPa                                                                                                                                                                                                                
+[STAT] ok=52 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5C 0x20 0x81 0x92 0x80  adc_P=447938 adc_T=530728                                                                                                                                                                              
+T = 26.79 C   P = 948.96 hPa                                                                                                                                                                                                                
+[STAT] ok=53 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5C 0xA0 0x81 0x93 0x00  adc_P=447946 adc_T=530736                                                                                                                                                                              
+T = 26.79 C   P = 949.00 hPa                                                                                                                                                                                                                
+[STAT] ok=54 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5C 0xD0 0x81 0x94 0x00  adc_P=447949 adc_T=530752                                                                                                                                                                              
+T = 26.80 C   P = 949.00 hPa                                                                                                                                                                                                                
+[STAT] ok=55 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5C 0xB0 0x81 0x94 0x80  adc_P=447947 adc_T=530760                                                                                                                                                                              
+T = 26.80 C   P = 949.00 hPa                                                                                                                                                                                                                
+[STAT] ok=56 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5C 0xE0 0x81 0x95 0x00  adc_P=447950 adc_T=530768                                                                                                                                                                              
+T = 26.80 C   P = 949.00 hPa                                                                                                                                                                                                                
+[STAT] ok=57 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5C 0xF0 0x81 0x95 0x00  adc_P=447951 adc_T=530768                                                                                                                                                                              
+T = 26.80 C   P = 948.99 hPa                                                                                                                                                                                                                
+[STAT] ok=58 errors=0                                                                                                                                                                                                                       
+*** Booting nRF Connect SDK Bare Metal v2.0.1-51484143c091 ***                                                                                                                                                                              
+                                                                                                                                                                                                                                            
+BMP280 (TWIM21, SCL=P1.11, SDA=P1.10)                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xD0 len=1 -> OK                                                                                                                                                                                                  
+[BMP] probing 0x76 then 0x77 (read chip ID reg 0xD0)                                                                                                                                                                                        
+Found device at 0x76, chip ID 0x58 (BMP280)                                                                                                                                                                                                 
+[I2C] WRITE addr=0x76 reg=0xE0 len=1 -> OK                                                                                                                                                                                                  
+[I2C] READ  addr=0x76 reg=0x88 len=24 -> OK                                                                                                                                                                                                 
+[BMP] calibration bytes: 0xF9 0x6C 0x5A 0x68 0x18 0xFC 0xA7 0x8D 0x50 0xD6 0xD0 0x0B 0x6E 0x0C 0xBE 0x00 0xF9 0xFF 0x8C 0x3C 0xF8 0xC6 0x70 0x17                                                                                            
+[I2C] WRITE addr=0x76 reg=0xF5 len=1 -> OK                                                                                                                                                                                                  
+[I2C] WRITE addr=0x76 reg=0xF4 len=1 -> OK                                                                                                                                                                                                  
+[I2C] READ  addr=0x76 reg=0xF4 len=1 -> OK                                                                                                                                                                                                  
+[BMP] ctrl_meas readback=0x57 (matches, sensor is measuring)                                                                                                                                                                                
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5F 0x50 0x81 0x9F 0x80  adc_P=447989 adc_T=530936                                                                                                                                                                              
+T = 26.85 C   P = 949.00 hPa                                                                                                                                                                                                                
+[STAT] ok=1 errors=0                                                                                                                                                                                                                        
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5E 0xC0 0x81 0x9E 0x00  adc_P=447980 adc_T=530912                                                                                                                                                                              
+T = 26.85 C   P = 948.99 hPa                                                                                                                                                                                                                
+[STAT] ok=2 errors=0                                                                                                                                                                                                                        
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5E 0x50 0x81 0x9B 0x00  adc_P=447973 adc_T=530864                                                                                                                                                                              
+T = 26.83 C   P = 949.01 hPa                                                                                                                                                                                                                
+[STAT] ok=3 errors=0                                                                                                                                                                                                                        
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5E 0x20 0x81 0x9A 0x00  adc_P=447970 adc_T=530848                                                                                                                                                                              
+T = 26.83 C   P = 948.97 hPa                                                                                                                                                                                                                
+[STAT] ok=4 errors=0                                                                                                                                                                                                                        
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5D 0xB0 0x81 0x99 0x00  adc_P=447963 adc_T=530832                                                                                                                                                                              
+T = 26.82 C   P = 949.00 hPa                                                                                                                                                                                                                
+[STAT] ok=5 errors=0                                                                                                                                                                                                                        
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5D 0x60 0x81 0x98 0x80  adc_P=447958 adc_T=530824                                                                                                                                                                              
+T = 26.82 C   P = 949.01 hPa                                                                                                                                                                                                                
+[STAT] ok=6 errors=0                                                                                                                                                                                                                        
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5D 0x50 0x81 0x97 0x80  adc_P=447957 adc_T=530808                                                                                                                                                                              
+T = 26.81 C   P = 949.01 hPa                                                                                                                                                                                                                
+[STAT] ok=7 errors=0                                                                                                                                                                                                                        
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5D 0x10 0x81 0x97 0x80  adc_P=447953 adc_T=530808                                                                                                                                                                              
+T = 26.81 C   P = 949.02 hPa                                                                                                                                                                                                                
+[STAT] ok=8 errors=0                                                                                                                                                                                                                        
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5D 0x10 0x81 0x97 0x80  adc_P=447953 adc_T=530808                                                                                                                                                                              
+T = 26.81 C   P = 949.02 hPa                                                                                                                                                                                                                
+[STAT] ok=9 errors=0                                                                                                                                                                                                                        
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5D 0x20 0x81 0x97 0x80  adc_P=447954 adc_T=530808                                                                                                                                                                              
+T = 26.81 C   P = 949.01 hPa                                                                                                                                                                                                                
+[STAT] ok=10 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5D 0x20 0x81 0x97 0x80  adc_P=447954 adc_T=530808                                                                                                                                                                              
+T = 26.81 C   P = 949.01 hPa                                                                                                                                                                                                                
+[STAT] ok=11 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5D 0x20 0x81 0x97 0x00  adc_P=447954 adc_T=530800                                                                                                                                                                              
+T = 26.81 C   P = 949.01 hPa                                                                                                                                                                                                                
+[STAT] ok=12 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5D 0x10 0x81 0x97 0x00  adc_P=447953 adc_T=530800                                                                                                                                                                              
+T = 26.81 C   P = 949.02 hPa                                                                                                                                                                                                                
+[STAT] ok=13 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5D 0x10 0x81 0x97 0x00  adc_P=447953 adc_T=530800                                                                                                                                                                              
+T = 26.81 C   P = 949.02 hPa                                                                                                                                                                                                                
+[STAT] ok=14 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5D 0x10 0x81 0x97 0x00  adc_P=447953 adc_T=530800                                                                                                                                                                              
+T = 26.81 C   P = 949.02 hPa                                                                                                                                                                                                                
+[STAT] ok=15 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5D 0x30 0x81 0x97 0x00  adc_P=447955 adc_T=530800                                                                                                                                                                              
+T = 26.81 C   P = 949.01 hPa                                                                                                                                                                                                                
+[STAT] ok=16 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5D 0x30 0x81 0x97 0x00  adc_P=447955 adc_T=530800                                                                                                                                                                              
+T = 26.81 C   P = 949.01 hPa                                                                                                                                                                                                                
+[STAT] ok=17 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5D 0x30 0x81 0x96 0x80  adc_P=447955 adc_T=530792                                                                                                                                                                              
+T = 26.81 C   P = 949.01 hPa                                                                                                                                                                                                                
+[STAT] ok=18 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5D 0x30 0x81 0x97 0x00  adc_P=447955 adc_T=530800                                                                                                                                                                              
+T = 26.81 C   P = 949.01 hPa                                                                                                                                                                                                                
+[STAT] ok=19 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5D 0x70 0x81 0x97 0x00  adc_P=447959 adc_T=530800                                                                                                                                                                              
+T = 26.81 C   P = 949.01 hPa                                                                                                                                                                                                                
+[STAT] ok=20 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5D 0x90 0x81 0x97 0x80  adc_P=447961 adc_T=530808                                                                                                                                                                              
+T = 26.81 C   P = 949.00 hPa                                                                                                                                                                                                                
+[STAT] ok=21 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5D 0xC0 0x81 0x98 0x00  adc_P=447964 adc_T=530816                                                                                                                                                                              
+T = 26.82 C   P = 949.00 hPa                                                                                                                                                                                                                
+[STAT] ok=22 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5D 0xD0 0x81 0x98 0x80  adc_P=447965 adc_T=530824                                                                                                                                                                              
+T = 26.82 C   P = 948.99 hPa                                                                                                                                                                                                                
+[STAT] ok=23 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5D 0xD0 0x81 0x99 0x00  adc_P=447965 adc_T=530832                                                                                                                                                                              
+T = 26.82 C   P = 948.99 hPa                                                                                                                                                                                                                
+[STAT] ok=24 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5E 0x30 0x81 0x99 0x80  adc_P=447971 adc_T=530840                                                                                                                                                                              
+T = 26.82 C   P = 948.97 hPa                                                                                                                                                                                                                
+[STAT] ok=25 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5E 0x50 0x81 0x9A 0x00  adc_P=447973 adc_T=530848                                                                                                                                                                              
+T = 26.83 C   P = 948.97 hPa                                                                                                                                                                                                                
+[STAT] ok=26 errors=0                                                                                                                                                                                                                       
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK                                                                                                                                                                                                  
+[RAW] 0x6D 0x5E 0x30 0x81 0x9B 0x00  adc_P=447971 adc_T=530864                                                                                                                                                                              
+T = 26.83 C   P = 949.01 hPa                                                                                                                                                                                                                
+[STAT] ok=27 errors=0                                                                                                                                                                                                                       
+                                                                                                                                                                                                                                            
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x5E 0x40 0x81 0x9B 0x80  adc_P=447972 adc_T=530872
+T = 26.83 C   P = 949.01 hPa
+[STAT] ok=28 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x5E 0x70 0x81 0x9C 0x00  adc_P=447975 adc_T=530880
+T = 26.84 C   P = 949.00 hPa
+[STAT] ok=29 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x5E 0xB0 0x81 0x9C 0x80  adc_P=447979 adc_T=530888
+T = 26.84 C   P = 949.00 hPa
+[STAT] ok=30 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x5F 0x10 0x81 0x9D 0x00  adc_P=447985 adc_T=530896
+T = 26.84 C   P = 948.97 hPa
+[STAT] ok=31 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x5F 0x00 0x81 0x9D 0x80  adc_P=447984 adc_T=530904
+T = 26.84 C   P = 948.97 hPa
+[STAT] ok=32 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x5F 0x30 0x81 0x9E 0x00  adc_P=447987 adc_T=530912
+T = 26.85 C   P = 948.97 hPa
+[STAT] ok=33 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x5F 0x40 0x81 0x9E 0x80  adc_P=447988 adc_T=530920
+T = 26.85 C   P = 949.00 hPa
+[STAT] ok=34 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x5F 0x70 0x81 0x9F 0x80  adc_P=447991 adc_T=530936
+T = 26.85 C   P = 949.00 hPa
+[STAT] ok=35 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x5F 0x90 0x81 0x9F 0x80  adc_P=447993 adc_T=530936
+T = 26.85 C   P = 949.00 hPa
+[STAT] ok=36 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x5F 0xA0 0x81 0xA0 0x00  adc_P=447994 adc_T=530944
+T = 26.86 C   P = 948.99 hPa
+[STAT] ok=37 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x5F 0x80 0x81 0xA0 0x80  adc_P=447992 adc_T=530952
+T = 26.86 C   P = 949.00 hPa
+[STAT] ok=38 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x5F 0xE0 0x81 0xA1 0x00  adc_P=447998 adc_T=530960
+T = 26.86 C   P = 948.99 hPa
+[STAT] ok=39 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x60 0x10 0x81 0xA1 0x80  adc_P=448001 adc_T=530968
+T = 26.86 C   P = 948.97 hPa
+[STAT] ok=40 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x60 0x00 0x81 0xA2 0x00  adc_P=448000 adc_T=530976
+T = 26.87 C   P = 949.01 hPa
+[STAT] ok=41 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x60 0x50 0x81 0xA2 0x80  adc_P=448005 adc_T=530984
+T = 26.87 C   P = 949.00 hPa
+[STAT] ok=42 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x60 0x40 0x81 0xA2 0x80  adc_P=448004 adc_T=530984
+T = 26.87 C   P = 949.00 hPa
+[STAT] ok=43 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x60 0x50 0x81 0xA3 0x00  adc_P=448005 adc_T=530992
+T = 26.87 C   P = 949.00 hPa
+[STAT] ok=44 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x60 0x60 0x81 0xA3 0x80  adc_P=448006 adc_T=531000
+T = 26.88 C   P = 949.00 hPa
+[STAT] ok=45 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x60 0x40 0x81 0xA3 0x80  adc_P=448004 adc_T=531000
+T = 26.88 C   P = 949.00 hPa
+[STAT] ok=46 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x60 0x50 0x81 0xA4 0x00  adc_P=448005 adc_T=531008
+T = 26.88 C   P = 949.00 hPa
+[STAT] ok=47 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x61 0x00 0x81 0xA4 0x80  adc_P=448016 adc_T=531016
+T = 26.88 C   P = 948.97 hPa
+[STAT] ok=48 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x61 0x00 0x81 0xA4 0x80  adc_P=448016 adc_T=531016
+T = 26.88 C   P = 948.97 hPa
+[STAT] ok=49 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x61 0x30 0x81 0xA4 0x80  adc_P=448019 adc_T=531016
+T = 26.88 C   P = 948.96 hPa
+[STAT] ok=50 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x61 0x70 0x81 0xA5 0x00  adc_P=448023 adc_T=531024
+T = 26.88 C   P = 948.96 hPa
+[STAT] ok=51 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x61 0x60 0x81 0xA5 0x00  adc_P=448022 adc_T=531024
+T = 26.88 C   P = 948.96 hPa
+[STAT] ok=52 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x61 0x70 0x81 0xA5 0x80  adc_P=448023 adc_T=531032
+T = 26.89 C   P = 948.96 hPa
+[STAT] ok=53 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x61 0x90 0x81 0xA6 0x80  adc_P=448025 adc_T=531048
+T = 26.89 C   P = 948.99 hPa
+[STAT] ok=54 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x61 0xC0 0x81 0xA7 0x80  adc_P=448028 adc_T=531064
+T = 26.90 C   P = 948.97 hPa
+[STAT] ok=55 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x62 0x20 0x81 0xA8 0x80  adc_P=448034 adc_T=531080
+T = 26.90 C   P = 948.96 hPa
+[STAT] ok=56 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x62 0xA0 0x81 0xA9 0x00  adc_P=448042 adc_T=531088
+T = 26.90 C   P = 948.95 hPa
+[STAT] ok=57 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x62 0xD0 0x81 0xAA 0x80  adc_P=448045 adc_T=531112
+T = 26.91 C   P = 948.97 hPa
+[STAT] ok=58 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x63 0x10 0x81 0xAC 0x80  adc_P=448049 adc_T=531144
+T = 26.92 C   P = 948.96 hPa
+[STAT] ok=59 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x63 0x50 0x81 0xAD 0x80  adc_P=448053 adc_T=531160
+T = 26.93 C   P = 948.99 hPa
+[STAT] ok=60 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x64 0x10 0x81 0xB0 0x80  adc_P=448065 adc_T=531208
+T = 26.94 C   P = 948.96 hPa
+[STAT] ok=61 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x64 0x50 0x81 0xB2 0x00  adc_P=448069 adc_T=531232
+T = 26.95 C   P = 948.99 hPa
+[STAT] ok=62 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x65 0x10 0x81 0xB4 0x80  adc_P=448081 adc_T=531272
+T = 26.96 C   P = 948.95 hPa
+[STAT] ok=63 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x65 0xA0 0x81 0xB6 0x80  adc_P=448090 adc_T=531304
+T = 26.97 C   P = 948.96 hPa
+[STAT] ok=64 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x66 0x70 0x81 0xBA 0x00  adc_P=448103 adc_T=531360
+T = 26.99 C   P = 949.00 hPa
+[STAT] ok=65 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x66 0xF0 0x81 0xBB 0x80  adc_P=448111 adc_T=531384
+T = 27.00 C   P = 948.99 hPa
+[STAT] ok=66 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x67 0xD0 0x81 0xBF 0x00  adc_P=448125 adc_T=531440
+T = 27.01 C   P = 948.99 hPa
+[STAT] ok=67 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x68 0x50 0x81 0xC1 0x00  adc_P=448133 adc_T=531472
+T = 27.02 C   P = 949.00 hPa
+[STAT] ok=68 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x69 0x50 0x81 0xC5 0x80  adc_P=448149 adc_T=531544
+T = 27.05 C   P = 948.99 hPa
+[STAT] ok=69 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x69 0x90 0x81 0xC7 0x00  adc_P=448153 adc_T=531568
+T = 27.05 C   P = 948.99 hPa
+[STAT] ok=70 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6A 0x60 0x81 0xCA 0x00  adc_P=448166 adc_T=531616
+T = 27.07 C   P = 948.99 hPa
+[STAT] ok=71 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6A 0x90 0x81 0xCB 0x80  adc_P=448169 adc_T=531640
+T = 27.08 C   P = 948.97 hPa
+[STAT] ok=72 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6A 0xE0 0x81 0xCD 0x80  adc_P=448174 adc_T=531672
+T = 27.09 C   P = 949.00 hPa
+[STAT] ok=73 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6B 0x50 0x81 0xCE 0x00  adc_P=448181 adc_T=531680
+T = 27.09 C   P = 948.99 hPa
+[STAT] ok=74 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6B 0xE0 0x81 0xD0 0x00  adc_P=448190 adc_T=531712
+T = 27.10 C   P = 949.00 hPa
+[STAT] ok=75 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6C 0x30 0x81 0xD1 0x00  adc_P=448195 adc_T=531728
+T = 27.11 C   P = 948.99 hPa
+[STAT] ok=76 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6C 0x50 0x81 0xD1 0x00  adc_P=448197 adc_T=531728
+T = 27.11 C   P = 948.97 hPa
+[STAT] ok=77 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6C 0xA0 0x81 0xD2 0x80  adc_P=448202 adc_T=531752
+T = 27.11 C   P = 948.96 hPa
+[STAT] ok=78 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6C 0xC0 0x81 0xD3 0x80  adc_P=448204 adc_T=531768
+T = 27.12 C   P = 949.00 hPa
+[STAT] ok=79 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6D 0x10 0x81 0xD4 0x80  adc_P=448209 adc_T=531784
+T = 27.12 C   P = 948.99 hPa
+[STAT] ok=80 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6C 0xF0 0x81 0xD5 0x00  adc_P=448207 adc_T=531792
+T = 27.13 C   P = 948.99 hPa
+[STAT] ok=81 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6D 0x60 0x81 0xD6 0x80  adc_P=448214 adc_T=531816
+T = 27.13 C   P = 948.97 hPa
+[STAT] ok=82 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6D 0x70 0x81 0xD7 0x00  adc_P=448215 adc_T=531824
+T = 27.14 C   P = 948.97 hPa
+[STAT] ok=83 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6D 0xD0 0x81 0xD8 0x00  adc_P=448221 adc_T=531840
+T = 27.14 C   P = 948.99 hPa
+[STAT] ok=84 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6E 0x40 0x81 0xD8 0x00  adc_P=448228 adc_T=531840
+T = 27.14 C   P = 948.97 hPa
+[STAT] ok=85 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6E 0x90 0x81 0xD8 0x80  adc_P=448233 adc_T=531848
+T = 27.14 C   P = 948.96 hPa
+[STAT] ok=86 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6E 0x70 0x81 0xD9 0x00  adc_P=448231 adc_T=531856
+T = 27.15 C   P = 948.96 hPa
+[STAT] ok=87 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6E 0xA0 0x81 0xD9 0x80  adc_P=448234 adc_T=531864
+T = 27.15 C   P = 948.96 hPa
+[STAT] ok=88 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6E 0xD0 0x81 0xD9 0x80  adc_P=448237 adc_T=531864
+T = 27.15 C   P = 948.95 hPa
+[STAT] ok=89 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6F 0x00 0x81 0xDA 0x00  adc_P=448240 adc_T=531872
+T = 27.15 C   P = 948.95 hPa
+[STAT] ok=90 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6F 0x30 0x81 0xDA 0x80  adc_P=448243 adc_T=531880
+T = 27.15 C   P = 948.94 hPa
+[STAT] ok=91 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6F 0x40 0x81 0xDA 0x80  adc_P=448244 adc_T=531880
+T = 27.15 C   P = 948.94 hPa
+[STAT] ok=92 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6F 0x30 0x81 0xDB 0x00  adc_P=448243 adc_T=531888
+T = 27.16 C   P = 949.01 hPa
+[STAT] ok=93 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6F 0x30 0x81 0xDB 0x00  adc_P=448243 adc_T=531888
+T = 27.16 C   P = 949.01 hPa
+[STAT] ok=94 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6F 0x20 0x81 0xDB 0x80  adc_P=448242 adc_T=531896
+T = 27.16 C   P = 949.01 hPa
+[STAT] ok=95 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6F 0x20 0x81 0xDB 0x80  adc_P=448242 adc_T=531896
+T = 27.16 C   P = 949.01 hPa
+[STAT] ok=96 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6F 0x80 0x81 0xDB 0x00  adc_P=448248 adc_T=531888
+T = 27.16 C   P = 949.00 hPa
+[STAT] ok=97 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6F 0x60 0x81 0xDB 0x00  adc_P=448246 adc_T=531888
+T = 27.16 C   P = 949.00 hPa
+[STAT] ok=98 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6F 0x20 0x81 0xDB 0x00  adc_P=448242 adc_T=531888
+T = 27.16 C   P = 949.01 hPa
+[STAT] ok=99 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6F 0x00 0x81 0xDB 0x00  adc_P=448240 adc_T=531888
+T = 27.16 C   P = 949.01 hPa
+[STAT] ok=100 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6F 0x00 0x81 0xDB 0x00  adc_P=448240 adc_T=531888
+T = 27.16 C   P = 949.01 hPa
+[STAT] ok=101 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6F 0x30 0x81 0xDB 0x00  adc_P=448243 adc_T=531888
+T = 27.16 C   P = 949.01 hPa
+[STAT] ok=102 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6E 0xE0 0x81 0xDA 0x00  adc_P=448238 adc_T=531872
+T = 27.15 C   P = 948.95 hPa
+[STAT] ok=103 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6E 0xF0 0x81 0xDA 0x00  adc_P=448239 adc_T=531872
+T = 27.15 C   P = 948.95 hPa
+[STAT] ok=104 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6E 0xD0 0x81 0xD9 0x00  adc_P=448237 adc_T=531856
+T = 27.15 C   P = 948.95 hPa
+[STAT] ok=105 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6E 0xC0 0x81 0xD8 0x80  adc_P=448236 adc_T=531848
+T = 27.14 C   P = 948.96 hPa
+[STAT] ok=106 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6E 0x80 0x81 0xD7 0x80  adc_P=448232 adc_T=531832
+T = 27.14 C   P = 948.96 hPa
+[STAT] ok=107 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6E 0x90 0x81 0xD7 0x00  adc_P=448233 adc_T=531824
+T = 27.14 C   P = 948.94 hPa
+[STAT] ok=108 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6E 0x90 0x81 0xD5 0x80  adc_P=448233 adc_T=531800
+T = 27.13 C   P = 948.94 hPa
+[STAT] ok=109 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6E 0x60 0x81 0xD5 0x00  adc_P=448230 adc_T=531792
+T = 27.13 C   P = 948.94 hPa
+[STAT] ok=110 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6D 0xF0 0x81 0xD4 0x80  adc_P=448223 adc_T=531784
+T = 27.12 C   P = 948.95 hPa
+[STAT] ok=111 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6E 0x00 0x81 0xD4 0x00  adc_P=448224 adc_T=531776
+T = 27.12 C   P = 948.95 hPa
+[STAT] ok=112 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6E 0x00 0x81 0xD4 0x00  adc_P=448224 adc_T=531776
+T = 27.12 C   P = 948.95 hPa
+[STAT] ok=113 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6D 0xB0 0x81 0xD3 0x00  adc_P=448219 adc_T=531760
+T = 27.12 C   P = 948.94 hPa
+[STAT] ok=114 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6D 0xD0 0x81 0xD2 0x80  adc_P=448221 adc_T=531752
+T = 27.11 C   P = 948.94 hPa
+[STAT] ok=115 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6D 0xA0 0x81 0xD1 0x80  adc_P=448218 adc_T=531736
+T = 27.11 C   P = 948.94 hPa
+[STAT] ok=116 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6D 0x50 0x81 0xD1 0x00  adc_P=448213 adc_T=531728
+T = 27.11 C   P = 948.95 hPa
+[STAT] ok=117 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6C 0xF0 0x81 0xD0 0x00  adc_P=448207 adc_T=531712
+T = 27.10 C   P = 948.96 hPa
+[STAT] ok=118 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6D 0x00 0x81 0xCF 0x80  adc_P=448208 adc_T=531704
+T = 27.10 C   P = 948.94 hPa
+[STAT] ok=119 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6C 0x90 0x81 0xCF 0x00  adc_P=448201 adc_T=531696
+T = 27.10 C   P = 948.94 hPa
+[STAT] ok=120 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6C 0xA0 0x81 0xCE 0x80  adc_P=448202 adc_T=531688
+T = 27.09 C   P = 948.94 hPa
+[STAT] ok=121 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6C 0x90 0x81 0xCD 0x80  adc_P=448201 adc_T=531672
+T = 27.09 C   P = 948.94 hPa
+[STAT] ok=122 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6C 0x80 0x81 0xCC 0x80  adc_P=448200 adc_T=531656
+T = 27.08 C   P = 948.94 hPa
+[STAT] ok=123 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6C 0x70 0x81 0xCB 0x00  adc_P=448199 adc_T=531632
+T = 27.08 C   P = 948.93 hPa
+[STAT] ok=124 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6C 0x60 0x81 0xCA 0x80  adc_P=448198 adc_T=531624
+T = 27.07 C   P = 948.93 hPa
+[STAT] ok=125 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6C 0x00 0x81 0xC9 0x00  adc_P=448192 adc_T=531600
+T = 27.07 C   P = 948.94 hPa
+[STAT] ok=126 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6C 0x10 0x81 0xC8 0x80  adc_P=448193 adc_T=531592
+T = 27.06 C   P = 948.94 hPa
+[STAT] ok=127 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6B 0xD0 0x81 0xC7 0x80  adc_P=448189 adc_T=531576
+T = 27.06 C   P = 948.92 hPa
+[STAT] ok=128 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6B 0x80 0x81 0xC7 0x00  adc_P=448184 adc_T=531568
+T = 27.05 C   P = 948.93 hPa
+[STAT] ok=129 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6B 0x40 0x81 0xC6 0x00  adc_P=448180 adc_T=531552
+T = 27.05 C   P = 948.94 hPa
+[STAT] ok=130 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6B 0x00 0x81 0xC5 0x80  adc_P=448176 adc_T=531544
+T = 27.05 C   P = 948.94 hPa
+[STAT] ok=131 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6A 0xF0 0x81 0xC4 0x80  adc_P=448175 adc_T=531528
+T = 27.04 C   P = 948.94 hPa
+[STAT] ok=132 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6A 0xD0 0x81 0xC3 0x80  adc_P=448173 adc_T=531512
+T = 27.04 C   P = 948.93 hPa
+[STAT] ok=133 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6A 0x90 0x81 0xC2 0x80  adc_P=448169 adc_T=531496
+T = 27.03 C   P = 948.93 hPa
+[STAT] ok=134 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6A 0x40 0x81 0xC0 0x80  adc_P=448164 adc_T=531464
+T = 27.02 C   P = 948.94 hPa
+[STAT] ok=135 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x6A 0x40 0x81 0xC0 0x00  adc_P=448164 adc_T=531456
+T = 27.02 C   P = 948.92 hPa
+[STAT] ok=136 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x69 0xA0 0x81 0xBE 0x80  adc_P=448154 adc_T=531432
+T = 27.01 C   P = 948.94 hPa
+[STAT] ok=137 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x69 0x90 0x81 0xBE 0x00  adc_P=448153 adc_T=531424
+T = 27.01 C   P = 948.94 hPa
+[STAT] ok=138 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x69 0x20 0x81 0xBC 0x80  adc_P=448146 adc_T=531400
+T = 27.00 C   P = 948.94 hPa
+[STAT] ok=139 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x69 0x10 0x81 0xBC 0x00  adc_P=448145 adc_T=531392
+T = 27.00 C   P = 948.93 hPa
+[STAT] ok=140 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x68 0xA0 0x81 0xBB 0x00  adc_P=448138 adc_T=531376
+T = 26.99 C   P = 948.94 hPa
+[STAT] ok=141 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x68 0x60 0x81 0xBB 0x00  adc_P=448134 adc_T=531376
+T = 26.99 C   P = 948.94 hPa
+[STAT] ok=142 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x68 0x10 0x81 0xB9 0x80  adc_P=448129 adc_T=531352
+T = 26.99 C   P = 948.95 hPa
+[STAT] ok=143 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x67 0xF0 0x81 0xB9 0x00  adc_P=448127 adc_T=531344
+T = 26.98 C   P = 948.95 hPa
+[STAT] ok=144 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x67 0xE0 0x81 0xB8 0x00  adc_P=448126 adc_T=531328
+T = 26.98 C   P = 948.91 hPa
+[STAT] ok=145 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x67 0xC0 0x81 0xB7 0x00  adc_P=448124 adc_T=531312
+T = 26.97 C   P = 948.91 hPa
+[STAT] ok=146 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x67 0x20 0x81 0xB5 0x80  adc_P=448114 adc_T=531288
+T = 26.97 C   P = 948.93 hPa
+[STAT] ok=147 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x67 0x00 0x81 0xB5 0x00  adc_P=448112 adc_T=531280
+T = 26.96 C   P = 948.94 hPa
+[STAT] ok=148 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x67 0x00 0x81 0xB4 0x80  adc_P=448112 adc_T=531272
+T = 26.96 C   P = 948.91 hPa
+[STAT] ok=149 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x66 0xB0 0x81 0xB3 0x80  adc_P=448107 adc_T=531256
+T = 26.96 C   P = 948.92 hPa
+[STAT] ok=150 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x66 0xA0 0x81 0xB2 0x80  adc_P=448106 adc_T=531240
+T = 26.95 C   P = 948.92 hPa
+[STAT] ok=151 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x66 0x70 0x81 0xB1 0x80  adc_P=448103 adc_T=531224
+T = 26.95 C   P = 948.93 hPa
+[STAT] ok=152 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x66 0x20 0x81 0xB1 0x00  adc_P=448098 adc_T=531216
+T = 26.94 C   P = 948.91 hPa
+[STAT] ok=153 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x66 0x20 0x81 0xB0 0x00  adc_P=448098 adc_T=531200
+T = 26.94 C   P = 948.91 hPa
+[STAT] ok=154 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x66 0x00 0x81 0xAF 0x80  adc_P=448096 adc_T=531192
+T = 26.94 C   P = 948.91 hPa
+[STAT] ok=155 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x66 0x10 0x81 0xAE 0x80  adc_P=448097 adc_T=531176
+T = 26.93 C   P = 948.91 hPa
+[STAT] ok=156 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x66 0x00 0x81 0xAD 0x80  adc_P=448096 adc_T=531160
+T = 26.93 C   P = 948.91 hPa
+[STAT] ok=157 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x65 0x70 0x81 0xAC 0x80  adc_P=448087 adc_T=531144
+T = 26.92 C   P = 948.90 hPa
+[STAT] ok=158 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x65 0x10 0x81 0xAB 0x80  adc_P=448081 adc_T=531128
+T = 26.92 C   P = 948.92 hPa
+[STAT] ok=159 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x65 0x20 0x81 0xAA 0x80  adc_P=448082 adc_T=531112
+T = 26.91 C   P = 948.91 hPa
+[STAT] ok=160 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x65 0x30 0x81 0xAA 0x00  adc_P=448083 adc_T=531104
+T = 26.91 C   P = 948.91 hPa
+[STAT] ok=161 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x64 0xD0 0x81 0xA9 0x00  adc_P=448077 adc_T=531088
+T = 26.90 C   P = 948.90 hPa
+[STAT] ok=162 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x64 0xA0 0x81 0xA8 0x80  adc_P=448074 adc_T=531080
+T = 26.90 C   P = 948.90 hPa
+[STAT] ok=163 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x64 0x40 0x81 0xA8 0x00  adc_P=448068 adc_T=531072
+T = 26.90 C   P = 948.91 hPa
+[STAT] ok=164 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x64 0x20 0x81 0xA7 0x00  adc_P=448066 adc_T=531056
+T = 26.89 C   P = 948.92 hPa
+[STAT] ok=165 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x64 0x10 0x81 0xA6 0x80  adc_P=448065 adc_T=531048
+T = 26.89 C   P = 948.92 hPa
+[STAT] ok=166 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x63 0xF0 0x81 0xA5 0x80  adc_P=448063 adc_T=531032
+T = 26.89 C   P = 948.90 hPa
+[STAT] ok=167 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x63 0xE0 0x81 0xA4 0x80  adc_P=448062 adc_T=531016
+T = 26.88 C   P = 948.90 hPa
+[STAT] ok=168 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x63 0x60 0x81 0xA3 0x80  adc_P=448054 adc_T=531000
+T = 26.88 C   P = 948.91 hPa
+[STAT] ok=169 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x63 0x20 0x81 0xA2 0x80  adc_P=448050 adc_T=530984
+T = 26.87 C   P = 948.92 hPa
+[STAT] ok=170 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x62 0xE0 0x81 0xA1 0x00  adc_P=448046 adc_T=530960
+T = 26.86 C   P = 948.90 hPa
+[STAT] ok=171 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x62 0x70 0x81 0xA0 0x80  adc_P=448039 adc_T=530952
+T = 26.86 C   P = 948.91 hPa
+[STAT] ok=172 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x62 0x00 0x81 0x9F 0x00  adc_P=448032 adc_T=530928
+T = 26.85 C   P = 948.93 hPa
+[STAT] ok=173 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x61 0x90 0x81 0x9E 0x00  adc_P=448025 adc_T=530912
+T = 26.85 C   P = 948.91 hPa
+[STAT] ok=174 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x61 0x10 0x81 0x9D 0x00  adc_P=448017 adc_T=530896
+T = 26.84 C   P = 948.93 hPa
+[STAT] ok=175 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x61 0x30 0x81 0x9C 0x80  adc_P=448019 adc_T=530888
+T = 26.84 C   P = 948.93 hPa
+[STAT] ok=176 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x60 0xE0 0x81 0x9B 0x00  adc_P=448014 adc_T=530864
+T = 26.83 C   P = 948.93 hPa
+[STAT] ok=177 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x60 0xD0 0x81 0x9A 0x80  adc_P=448013 adc_T=530856
+T = 26.83 C   P = 948.94 hPa
+[STAT] ok=178 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x60 0x90 0x81 0x99 0x80  adc_P=448009 adc_T=530840
+T = 26.82 C   P = 948.92 hPa
+[STAT] ok=179 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x60 0xA0 0x81 0x99 0x00  adc_P=448010 adc_T=530832
+T = 26.82 C   P = 948.92 hPa
+[STAT] ok=180 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x60 0x60 0x81 0x98 0x00  adc_P=448006 adc_T=530816
+T = 26.82 C   P = 948.92 hPa
+[STAT] ok=181 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x60 0x30 0x81 0x97 0x80  adc_P=448003 adc_T=530808
+T = 26.81 C   P = 948.93 hPa
+[STAT] ok=182 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x60 0x50 0x81 0x95 0x80  adc_P=448005 adc_T=530776
+T = 26.80 C   P = 948.90 hPa
+[STAT] ok=183 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x60 0x10 0x81 0x95 0x00  adc_P=448001 adc_T=530768
+T = 26.80 C   P = 948.91 hPa
+[STAT] ok=184 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x5F 0x90 0x81 0x94 0x00  adc_P=447993 adc_T=530752
+T = 26.80 C   P = 948.92 hPa
+[STAT] ok=185 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x5F 0x80 0x81 0x94 0x00  adc_P=447992 adc_T=530752
+T = 26.80 C   P = 948.92 hPa
+[STAT] ok=186 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x5F 0x40 0x81 0x93 0x80  adc_P=447988 adc_T=530744
+T = 26.79 C   P = 948.93 hPa
+[STAT] ok=187 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x5F 0x30 0x81 0x93 0x00  adc_P=447987 adc_T=530736
+T = 26.79 C   P = 948.93 hPa
+[STAT] ok=188 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x5E 0xF0 0x81 0x92 0x80  adc_P=447983 adc_T=530728
+T = 26.79 C   P = 948.89 hPa
+[STAT] ok=189 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x5E 0xA0 0x81 0x91 0x80  adc_P=447978 adc_T=530712
+T = 26.78 C   P = 948.90 hPa
+[STAT] ok=190 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x5E 0x80 0x81 0x91 0x00  adc_P=447976 adc_T=530704
+T = 26.78 C   P = 948.90 hPa
+[STAT] ok=191 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x5E 0x40 0x81 0x90 0x00  adc_P=447972 adc_T=530688
+T = 26.78 C   P = 948.91 hPa
+[STAT] ok=192 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x5E 0x70 0x81 0x8F 0x00  adc_P=447975 adc_T=530672
+T = 26.77 C   P = 948.90 hPa
+[STAT] ok=193 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x5E 0x40 0x81 0x8E 0x00  adc_P=447972 adc_T=530656
+T = 26.77 C   P = 948.88 hPa
+[STAT] ok=194 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x5E 0x40 0x81 0x8D 0x80  adc_P=447972 adc_T=530648
+T = 26.76 C   P = 948.88 hPa
+[STAT] ok=195 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x5D 0xD0 0x81 0x8C 0x80  adc_P=447965 adc_T=530632
+T = 26.76 C   P = 948.89 hPa
+[STAT] ok=196 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x5D 0x90 0x81 0x8C 0x00  adc_P=447961 adc_T=530624
+T = 26.76 C   P = 948.90 hPa
+[STAT] ok=197 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x5D 0x10 0x81 0x8A 0x80  adc_P=447953 adc_T=530600
+T = 26.75 C   P = 948.89 hPa
+[STAT] ok=198 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x5C 0xF0 0x81 0x8A 0x00  adc_P=447951 adc_T=530592
+T = 26.75 C   P = 948.89 hPa
+[STAT] ok=199 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x5C 0xD0 0x81 0x88 0x80  adc_P=447949 adc_T=530568
+T = 26.74 C   P = 948.90 hPa
+[STAT] ok=200 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x5C 0xE0 0x81 0x88 0x80  adc_P=447950 adc_T=530568
+T = 26.74 C   P = 948.90 hPa
+[STAT] ok=201 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x5C 0x70 0x81 0x88 0x00  adc_P=447943 adc_T=530560
+T = 26.74 C   P = 948.91 hPa
+[STAT] ok=202 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x5C 0xA0 0x81 0x87 0x80  adc_P=447946 adc_T=530552
+T = 26.73 C   P = 948.90 hPa
+[STAT] ok=203 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x5C 0x80 0x81 0x87 0x00  adc_P=447944 adc_T=530544
+T = 26.73 C   P = 948.88 hPa
+[STAT] ok=204 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x5C 0x20 0x81 0x86 0x00  adc_P=447938 adc_T=530528
+T = 26.73 C   P = 948.89 hPa
+[STAT] ok=205 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x5C 0x10 0x81 0x85 0x80  adc_P=447937 adc_T=530520
+T = 26.72 C   P = 948.89 hPa
+[STAT] ok=206 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x5C 0x20 0x81 0x85 0x00  adc_P=447938 adc_T=530512
+T = 26.72 C   P = 948.89 hPa
+[STAT] ok=207 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x5C 0x20 0x81 0x85 0x00  adc_P=447938 adc_T=530512
+T = 26.72 C   P = 948.89 hPa
+[STAT] ok=208 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x5B 0xB0 0x81 0x84 0x00  adc_P=447931 adc_T=530496
+T = 26.72 C   P = 948.91 hPa
+[STAT] ok=209 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x5B 0xB0 0x81 0x83 0x80  adc_P=447931 adc_T=530488
+T = 26.71 C   P = 948.91 hPa
+[STAT] ok=210 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x5B 0x60 0x81 0x83 0x00  adc_P=447926 adc_T=530480
+T = 26.71 C   P = 948.89 hPa
+[STAT] ok=211 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x5B 0x30 0x81 0x82 0x80  adc_P=447923 adc_T=530472
+T = 26.71 C   P = 948.89 hPa
+[STAT] ok=212 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x5B 0x00 0x81 0x81 0x80  adc_P=447920 adc_T=530456
+T = 26.70 C   P = 948.90 hPa
+[STAT] ok=213 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x5A 0xB0 0x81 0x81 0x00  adc_P=447915 adc_T=530448
+T = 26.70 C   P = 948.91 hPa
+[STAT] ok=214 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x5A 0x70 0x81 0x80 0x80  adc_P=447911 adc_T=530440
+T = 26.70 C   P = 948.92 hPa
+[STAT] ok=215 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x5A 0x30 0x81 0x7F 0x80  adc_P=447907 adc_T=530424
+T = 26.69 C   P = 948.90 hPa
+[STAT] ok=216 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x59 0xD0 0x81 0x7E 0x80  adc_P=447901 adc_T=530408
+T = 26.69 C   P = 948.91 hPa
+[STAT] ok=217 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x59 0xF0 0x81 0x7E 0x00  adc_P=447903 adc_T=530400
+T = 26.68 C   P = 948.91 hPa
+[STAT] ok=218 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x59 0xC0 0x81 0x7D 0x00  adc_P=447900 adc_T=530384
+T = 26.68 C   P = 948.91 hPa
+[STAT] ok=219 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x59 0xB0 0x81 0x7C 0x00  adc_P=447899 adc_T=530368
+T = 26.68 C   P = 948.91 hPa
+[STAT] ok=220 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x59 0x70 0x81 0x7B 0x80  adc_P=447895 adc_T=530360
+T = 26.67 C   P = 948.89 hPa
+[STAT] ok=221 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x59 0x50 0x81 0x7A 0x80  adc_P=447893 adc_T=530344
+T = 26.67 C   P = 948.90 hPa
+[STAT] ok=222 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x59 0x20 0x81 0x7A 0x00  adc_P=447890 adc_T=530336
+T = 26.66 C   P = 948.90 hPa
+[STAT] ok=223 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x58 0xD0 0x81 0x79 0x80  adc_P=447885 adc_T=530328
+T = 26.66 C   P = 948.91 hPa
+[STAT] ok=224 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x58 0x90 0x81 0x79 0x00  adc_P=447881 adc_T=530320
+T = 26.66 C   P = 948.92 hPa
+[STAT] ok=225 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x58 0x50 0x81 0x78 0x00  adc_P=447877 adc_T=530304
+T = 26.65 C   P = 948.93 hPa
+[STAT] ok=226 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x58 0x40 0x81 0x78 0x00  adc_P=447876 adc_T=530304
+T = 26.65 C   P = 948.93 hPa
+[STAT] ok=227 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x58 0x40 0x81 0x77 0x80  adc_P=447876 adc_T=530296
+T = 26.65 C   P = 948.90 hPa
+[STAT] ok=228 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x58 0x00 0x81 0x77 0x80  adc_P=447872 adc_T=530296
+T = 26.65 C   P = 948.91 hPa
+[STAT] ok=229 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x57 0xB0 0x81 0x76 0x00  adc_P=447867 adc_T=530272
+T = 26.64 C   P = 948.92 hPa
+[STAT] ok=230 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x57 0x60 0x81 0x75 0x80  adc_P=447862 adc_T=530264
+T = 26.64 C   P = 948.93 hPa
+[STAT] ok=231 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x56 0xF0 0x81 0x74 0x80  adc_P=447855 adc_T=530248
+T = 26.64 C   P = 948.94 hPa
+[STAT] ok=232 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x56 0xE0 0x81 0x74 0x00  adc_P=447854 adc_T=530240
+T = 26.63 C   P = 948.92 hPa
+[STAT] ok=233 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x56 0x70 0x81 0x73 0x00  adc_P=447847 adc_T=530224
+T = 26.63 C   P = 948.93 hPa
+[STAT] ok=234 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x56 0x80 0x81 0x73 0x00  adc_P=447848 adc_T=530224
+T = 26.63 C   P = 948.93 hPa
+[STAT] ok=235 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x56 0x80 0x81 0x72 0x80  adc_P=447848 adc_T=530216
+T = 26.63 C   P = 948.93 hPa
+[STAT] ok=236 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x56 0x50 0x81 0x72 0x80  adc_P=447845 adc_T=530216
+T = 26.63 C   P = 948.93 hPa
+[STAT] ok=237 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x56 0x10 0x81 0x71 0x80  adc_P=447841 adc_T=530200
+T = 26.62 C   P = 948.94 hPa
+[STAT] ok=238 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x55 0xF0 0x81 0x71 0x00  adc_P=447839 adc_T=530192
+T = 26.62 C   P = 948.94 hPa
+[STAT] ok=239 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x55 0xE0 0x81 0x70 0x80  adc_P=447838 adc_T=530184
+T = 26.62 C   P = 948.94 hPa
+[STAT] ok=240 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x55 0x90 0x81 0x70 0x00  adc_P=447833 adc_T=530176
+T = 26.61 C   P = 948.90 hPa
+[STAT] ok=241 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x55 0x90 0x81 0x6F 0x80  adc_P=447833 adc_T=530168
+T = 26.61 C   P = 948.90 hPa
+[STAT] ok=242 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x55 0x70 0x81 0x6F 0x00  adc_P=447831 adc_T=530160
+T = 26.61 C   P = 948.91 hPa
+[STAT] ok=243 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x55 0x70 0x81 0x6F 0x00  adc_P=447831 adc_T=530160
+T = 26.61 C   P = 948.91 hPa
+[STAT] ok=244 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x55 0x40 0x81 0x6E 0x00  adc_P=447828 adc_T=530144
+T = 26.60 C   P = 948.91 hPa
+[STAT] ok=245 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x55 0x40 0x81 0x6E 0x00  adc_P=447828 adc_T=530144
+T = 26.60 C   P = 948.91 hPa
+[STAT] ok=246 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x55 0x20 0x81 0x6D 0x00  adc_P=447826 adc_T=530128
+T = 26.60 C   P = 948.92 hPa
+[STAT] ok=247 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x54 0xE0 0x81 0x6C 0x80  adc_P=447822 adc_T=530120
+T = 26.60 C   P = 948.92 hPa
+[STAT] ok=248 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x54 0xA0 0x81 0x6B 0x80  adc_P=447818 adc_T=530104
+T = 26.59 C   P = 948.90 hPa
+[STAT] ok=249 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x54 0x80 0x81 0x6B 0x00  adc_P=447816 adc_T=530096
+T = 26.59 C   P = 948.91 hPa
+[STAT] ok=250 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x54 0xB0 0x81 0x6B 0x00  adc_P=447819 adc_T=530096
+T = 26.59 C   P = 948.90 hPa
+[STAT] ok=251 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x54 0xB0 0x81 0x6A 0x80  adc_P=447819 adc_T=530088
+T = 26.59 C   P = 948.90 hPa
+[STAT] ok=252 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x54 0x50 0x81 0x6A 0x00  adc_P=447813 adc_T=530080
+T = 26.58 C   P = 948.91 hPa
+[STAT] ok=253 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x54 0x30 0x81 0x6A 0x00  adc_P=447811 adc_T=530080
+T = 26.58 C   P = 948.92 hPa
+[STAT] ok=254 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x53 0xF0 0x81 0x69 0x80  adc_P=447807 adc_T=530072
+T = 26.58 C   P = 948.92 hPa
+[STAT] ok=255 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x53 0xE0 0x81 0x69 0x80  adc_P=447806 adc_T=530072
+T = 26.58 C   P = 948.93 hPa
+[STAT] ok=256 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x53 0x90 0x81 0x69 0x80  adc_P=447801 adc_T=530072
+T = 26.58 C   P = 948.93 hPa
+[STAT] ok=257 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x53 0xA0 0x81 0x69 0x00  adc_P=447802 adc_T=530064
+T = 26.58 C   P = 948.93 hPa
+[STAT] ok=258 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x53 0x90 0x81 0x68 0x80  adc_P=447801 adc_T=530056
+T = 26.58 C   P = 948.91 hPa
+[STAT] ok=259 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x53 0xD0 0x81 0x68 0x80  adc_P=447805 adc_T=530056
+T = 26.58 C   P = 948.90 hPa
+[STAT] ok=260 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x53 0xB0 0x81 0x68 0x00  adc_P=447803 adc_T=530048
+T = 26.57 C   P = 948.90 hPa
+[STAT] ok=261 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x53 0xA0 0x81 0x68 0x00  adc_P=447802 adc_T=530048
+T = 26.57 C   P = 948.91 hPa
+[STAT] ok=262 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x53 0x90 0x81 0x67 0x80  adc_P=447801 adc_T=530040
+T = 26.57 C   P = 948.91 hPa
+[STAT] ok=263 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x53 0x60 0x81 0x67 0x80  adc_P=447798 adc_T=530040
+T = 26.57 C   P = 948.91 hPa
+[STAT] ok=264 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x53 0x70 0x81 0x67 0x00  adc_P=447799 adc_T=530032
+T = 26.57 C   P = 948.91 hPa
+[STAT] ok=265 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x53 0xA0 0x81 0x67 0x00  adc_P=447802 adc_T=530032
+T = 26.57 C   P = 948.91 hPa
+[STAT] ok=266 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x53 0x70 0x81 0x66 0x80  adc_P=447799 adc_T=530024
+T = 26.57 C   P = 948.91 hPa
+[STAT] ok=267 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x53 0x80 0x81 0x66 0x00  adc_P=447800 adc_T=530016
+T = 26.56 C   P = 948.91 hPa
+[STAT] ok=268 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x53 0x70 0x81 0x66 0x00  adc_P=447799 adc_T=530016
+T = 26.56 C   P = 948.91 hPa
+[STAT] ok=269 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x53 0x20 0x81 0x66 0x00  adc_P=447794 adc_T=530016
+T = 26.56 C   P = 948.92 hPa
+[STAT] ok=270 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x53 0x20 0x81 0x66 0x00  adc_P=447794 adc_T=530016
+T = 26.56 C   P = 948.92 hPa
+[STAT] ok=271 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x53 0x20 0x81 0x65 0x80  adc_P=447794 adc_T=530008
+T = 26.56 C   P = 948.92 hPa
+[STAT] ok=272 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x53 0x40 0x81 0x65 0x80  adc_P=447796 adc_T=530008
+T = 26.56 C   P = 948.92 hPa
+[STAT] ok=273 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x53 0x00 0x81 0x66 0x00  adc_P=447792 adc_T=530016
+T = 26.56 C   P = 948.93 hPa
+[STAT] ok=274 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x52 0xF0 0x81 0x65 0x80  adc_P=447791 adc_T=530008
+T = 26.56 C   P = 948.93 hPa
+[STAT] ok=275 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x52 0xD0 0x81 0x65 0x00  adc_P=447789 adc_T=530000
+T = 26.56 C   P = 948.93 hPa
+[STAT] ok=276 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x52 0x70 0x81 0x64 0x80  adc_P=447783 adc_T=529992
+T = 26.56 C   P = 948.91 hPa
+[STAT] ok=277 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x52 0x60 0x81 0x64 0x80  adc_P=447782 adc_T=529992
+T = 26.56 C   P = 948.92 hPa
+[STAT] ok=278 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x52 0xA0 0x81 0x64 0x80  adc_P=447786 adc_T=529992
+T = 26.56 C   P = 948.91 hPa
+[STAT] ok=279 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x52 0xB0 0x81 0x64 0x80  adc_P=447787 adc_T=529992
+T = 26.56 C   P = 948.91 hPa
+[STAT] ok=280 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x52 0xD0 0x81 0x64 0x00  adc_P=447789 adc_T=529984
+T = 26.55 C   P = 948.90 hPa
+[STAT] ok=281 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x52 0xB0 0x81 0x63 0x80  adc_P=447787 adc_T=529976
+T = 26.55 C   P = 948.91 hPa
+[STAT] ok=282 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x52 0x80 0x81 0x63 0x00  adc_P=447784 adc_T=529968
+T = 26.55 C   P = 948.91 hPa
+[STAT] ok=283 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x52 0x40 0x81 0x63 0x00  adc_P=447780 adc_T=529968
+T = 26.55 C   P = 948.92 hPa
+[STAT] ok=284 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x52 0x40 0x81 0x63 0x00  adc_P=447780 adc_T=529968
+T = 26.55 C   P = 948.92 hPa
+[STAT] ok=285 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x52 0x20 0x81 0x63 0x00  adc_P=447778 adc_T=529968
+T = 26.55 C   P = 948.93 hPa
+[STAT] ok=286 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x52 0x50 0x81 0x62 0x80  adc_P=447781 adc_T=529960
+T = 26.55 C   P = 948.92 hPa
+[STAT] ok=287 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x52 0x40 0x81 0x62 0x80  adc_P=447780 adc_T=529960
+T = 26.55 C   P = 948.92 hPa
+[STAT] ok=288 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x51 0xE0 0x81 0x62 0x00  adc_P=447774 adc_T=529952
+T = 26.54 C   P = 948.93 hPa
+[STAT] ok=289 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x51 0xB0 0x81 0x62 0x00  adc_P=447771 adc_T=529952
+T = 26.54 C   P = 948.94 hPa
+[STAT] ok=290 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x51 0xB0 0x81 0x61 0x80  adc_P=447771 adc_T=529944
+T = 26.54 C   P = 948.94 hPa
+[STAT] ok=291 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x51 0x90 0x81 0x61 0x00  adc_P=447769 adc_T=529936
+T = 26.54 C   P = 948.91 hPa
+[STAT] ok=292 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x51 0x80 0x81 0x61 0x00  adc_P=447768 adc_T=529936
+T = 26.54 C   P = 948.92 hPa
+[STAT] ok=293 errors=0
+[I2C] READ  addr=0x76 reg=0xF7 len=6 -> OK
+[RAW] 0x6D 0x51 0xB0 0x81 0x60 0x80  adc_P=447771 adc_T=529928
+T = 26.54 C   P = 948.91 hPa
+[STAT] ok=294 errors=0

@@ -1,0 +1,66 @@
+CS   P2.06 -> display pin 24: now ~0 V (otherwise 3.3 V)                        
+DC   P2.08 -> display pin 18: now ~3.3 V (otherwise 0 V)                        
+SCK  P1.11 -> display pin 23: now ~3.3 V (otherwise 0 V)                        
+MOSI P1.12 -> display pin 19: now ~3.3 V (otherwise 0 V)                        
+PIN TEST done                                                                   
+SPI ready (software bit-bang, mode 0)                                           
+TOUCH PROBE: reading XPT2046 over the same SPI wires (no touch needed)          
+  MISO pull-down: X=0 Y=0 Z1=0 Z2=0                                             
+  MISO pull-up  : X=4095 Y=4095 Z1=4095 Z2=4095                                 
+  RESULT: MISO is NOT driven -> touch chip silent. Check pin 21 -> P0.04, pin 26
+ -> P1.14,                                                                      
+    LCD init done                                                               
+Demo drawn                                                                      
+*** Booting nRF Connect SDK Bare Metal v2.0.1-51484143c091 ***                  
+                                                                                
+LCD35_SPI (SPIM22, SCK=P1.11, MOSI=P1.12, CS=P2.06, RS=P2.08, RST=P2.10)        
+PIN TEST: measure each display pin to GND with a multimeter                     
+RST  P2.10 -> display pin 22: now ~3.3 V (otherwise 0 V)                        
+CS   P2.06 -> display pin 24: now ~0 V (otherwise 3.3 V)                        
+DC   P2.08 -> display pin 18: now ~3.3 V (otherwise 0 V)                        
+SCK  P1.11 -> display pin 23: now ~3.3 V (otherwise 0 V)                        
+MOSI P1.12 -> display pin 19: now ~3.3 V (otherwise 0 V)                        
+PIN TEST done                                                                   
+SPI ready (software bit-bang, mode 0)                                           
+TOUCH PROBE: reading XPT2046 over the same SPI wires (no touch needed)          
+  MISO pull-down: X=0 Y=0 Z1=0 Z2=0                                             
+  MISO pull-up  : X=4095 Y=4095 Z1=4095 Z2=4095                                 
+  RESULT: MISO is NOT driven -> touch chip silent. Check pin 21 -> P0.04, pin 26
+ -> P1.14,                                                                      
+    LCD init done                                                               
+Demo drawn                                                                      
+                                                                                
+*** Booting nRF Connect SDK Bare Metal v2.0.1-51484143c091 ***
+
+LCD35_SPI (SPIM22, SCK=P1.11, MOSI=P1.12, CS=P2.06, RS=P2.08, RST=P2.10)
+PIN TEST: measure each display pin to GND with a multimeter
+RST  P2.10 -> display pin 22: now ~3.3 V (otherwise 0 V)
+CS   P2.06 -> display pin 24: now ~0 V (otherwise 3.3 V)
+DC   P2.08 -> display pin 18: now ~3.3 V (otherwise 0 V)
+SCK  P1.11 -> display pin 23: now ~3.3 V (otherwise 0 V)
+MOSI P1.12 -> display pin 19: now ~3.3 V (otherwise 0 V)
+PIN TEST done
+SPI ready (software bit-bang, mode 0)
+TOUCH PROBE: reading XPT2046 over the same SPI wires (no touch needed)
+  MISO pull-down: X=0 Y=0 Z1=0 Z2=0
+  MISO pull-up  : X=4095 Y=4095 Z1=4095 Z2=4095
+  RESULT: MISO is NOT driven -> touch chip silent. Check pin 21 -> P0.04, pin 26 -> P1.14,
+    LCD init done
+Demo drawn
+*** Booting nRF Connect SDK Bare Metal v2.0.1-51484143c091 ***
+
+LCD35_SPI (SPIM22, SCK=P1.11, MOSI=P1.12, CS=P2.06, RS=P2.08, RST=P2.10)
+PIN TEST: measure each display pin to GND with a multimeter
+RST  P2.10 -> display pin 22: now ~3.3 V (otherwise 0 V)
+CS   P2.06 -> display pin 24: now ~0 V (otherwise 3.3 V)
+DC   P2.08 -> display pin 18: now ~3.3 V (otherwise 0 V)
+SCK  P1.11 -> display pin 23: now ~3.3 V (otherwise 0 V)
+MOSI P1.12 -> display pin 19: now ~3.3 V (otherwise 0 V)
+PIN TEST done
+SPI ready (software bit-bang, mode 0)
+TOUCH PROBE: reading XPT2046 over the same SPI wires (no touch needed)
+  MISO pull-down: X=0 Y=0 Z1=0 Z2=0
+  MISO pull-up  : X=4095 Y=4095 Z1=4095 Z2=4095
+  RESULT: MISO is NOT driven -> touch chip silent. Check pin 21 -> P0.04, pin 26 -> P1.14,
+    LCD init done
+Demo drawn

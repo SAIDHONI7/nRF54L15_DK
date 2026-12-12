@@ -1,0 +1,47 @@
+Get-Command west
+
+
+cd C:\ncs\nrf-bm\v2.0.1
+west build -p -b bm_nrf54l15dk/nrf54l15/cpuapp/s115_softdevice -d C:\ncs\nrf-bm\BLINK\build_bm C:\ncs\nrf-bm\BLINK
+
+
+west flash -d C:\ncs\nrf-bm\BLINK\build_bm
+-------------------------------------------------
+bm_nrf54l15dk/nrf54l15/cpuapp/s115_softdevice
+
+-------------------------------------------------
+
+https://docs.nordicsemi.com/r/bundle/ug_nrf54l15_dk/page/ug/nrf54l15_dk/hw_desription/connector_if.html
+
+
+https://docs.nordicsemi.com/r/bundle/ps_nrf54l15/page/keyfeatures_html5.html
+
+=====================================================================
+PS C:\ncs\nrf-bm\ALL_LEDS> +++++++++ Replace ALL_LEDS with file name 
+=====================================================================
+Run these in the terminal you have open. The first block builds from scratch, and the second flashes.
+
+Build
+===========
+$APP = "C:\ncs\nrf-bm\ALL_LEDS"
+cd C:\ncs\nrf-bm\v2.0.1
+west build -p -b bm_nrf54l15dk/nrf54l15/cpuapp/s115_softdevice -d "$APP\build_bm" $APP
+
+The build should end with the memory table and Completed 'softdevice'.
+
+Flash
+============
+Connect the DK to the J-Link USB-C port and switch POWER to ON first, then run:
+
+west flash -d "$APP\build_bm"
+
+All four LEDs should blink together every half second.
+
+For later builds
+================
+After you edit main.c, rebuild without -p, which is faster:
+
+$APP = "C:\ncs\nrf-bm\ALL_LEDS"
+cd C:\ncs\nrf-bm\v2.0.1
+west build -d "$APP\build_bm"
+west flash -d "$APP\build_bm"
